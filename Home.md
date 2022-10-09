@@ -1,2 +1,2 @@
-- <a href="/wiki/env-vars"> ENV Variables </a>
-- <a href="/wiki/commands"> Commands </a>
+- <a href="/WhatsGram/WhatsGram/wiki/env-vars"> ENV Variables </a>
+- <a href="/WhatsGram/WhatsGram/wiki/commands"> Commands </a>
